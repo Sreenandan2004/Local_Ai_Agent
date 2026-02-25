@@ -12,10 +12,11 @@ prompt = ChatPromptTemplate.from_template(template)
 chain = prompt | model
 
 while True:
-    print("-------------------------\n\n")
+    print("-------------------------")
     question=input("Ask your question(q to quit): ")
-    print("\n\n-------------------------")
+    print("-------------------------")
     if question.lower() == "q":
+        print("Thank You for using the Agent")
         break
     reviews=retriever.invoke(question)
     result=chain.invoke({"reviews": reviews, "question": question})
