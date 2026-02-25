@@ -1,0 +1,4 @@
+langchain_community
+langchain_ollama
+langchain
+langchain_chroma
